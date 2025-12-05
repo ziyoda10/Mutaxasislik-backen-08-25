@@ -14,3 +14,5 @@
 # git branch -M main
 # git remote add origin git@github.com:whitewolf031/Mutaxasisilik_bakcned-08-25.git
 # git push origin main
+
+# add ziyoda repo
